@@ -19,7 +19,4 @@ A simple campaign calculator that estimates the number of prospects, leads, and 
 ## Run the project
 
 Download `leadpredictor.html` and open it in a modern web browser.
-## Deployment
 
-The project is deployed on Netlify and published from the `main` branch.  
-Live site: https://lead-predictor1.netlify.app/
